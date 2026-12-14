@@ -1,0 +1,5 @@
+*.bak_*
+_screenshots/
+build/
+.godot/
+*.log

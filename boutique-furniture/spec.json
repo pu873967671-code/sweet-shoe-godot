@@ -1,0 +1,461 @@
+{
+ "version": 1,
+ "projection": "isometric 2:1 (dimetric); grid (i,j) -> screen x=(i-j)*tile_w/2, y=(i+j)*tile_h/2 from the back corner",
+ "tile_w": 128,
+ "tile_h": 64,
+ "hires_scale": 2,
+ "facing": "default sprites face LOWER-LEFT (back against the RIGHT wall, i.e. the j=0 wall; long side along i). _m sprites are horizontal mirrors facing LOWER-RIGHT for the LEFT wall (i=0); footprint a/b swap.",
+ "anchor_rule": "Every floor sprite: canvas bottom edge == bottom corner of the footprint diamond. anchor=[x,y] in sprite px is that bottom corner; place sprite so anchor lands on screen point of grid corner (i0+a, j0+b). footprint_left_x = anchor_x - a*tile_w/2.",
+ "room": {
+  "file": "out/room_iso_8x8.png",
+  "size": [
+   1299,
+   1235
+  ],
+  "grid": [
+   8,
+   8
+  ],
+  "tile_w": 128,
+  "tile_h": 64,
+  "back_corner_px": [
+   651,
+   606
+  ],
+  "left_corner_px": [
+   139,
+   862
+  ],
+  "right_corner_px": [
+   1163,
+   862
+  ],
+  "front_corner_px": [
+   651,
+   1118
+  ],
+  "axes": "i runs along the RIGHT (mint) wall toward the right corner; j runs along the LEFT (pink) wall toward the left corner",
+  "approx_wall_height_px": 480,
+  "notes": "left wall has an arched doorway around j=3..6 (keep clear); right wall has a window around i=2.5..5 (sprites can stand in front of it)"
+ },
+ "items": {
+  "sofa1": {
+   "file": "out/f_sofa1.png",
+   "hires": "out/hires/f_sofa1.png",
+   "size": [
+    192,
+    151
+   ],
+   "anchor": [
+    128,
+    151
+   ],
+   "footprint": [
+    2,
+    1
+   ],
+   "footprint_diamond_px": [
+    192,
+    96
+   ],
+   "footprint_left_x": 0,
+   "tile_w_suggested": 128
+  },
+  "sofa2": {
+   "file": "out/f_sofa2.png",
+   "hires": "out/hires/f_sofa2.png",
+   "size": [
+    192,
+    191
+   ],
+   "anchor": [
+    128,
+    191
+   ],
+   "footprint": [
+    2,
+    1
+   ],
+   "footprint_diamond_px": [
+    192,
+    96
+   ],
+   "footprint_left_x": 0,
+   "tile_w_suggested": 128
+  },
+  "counter1": {
+   "file": "out/f_counter1.png",
+   "hires": "out/hires/f_counter1.png",
+   "size": [
+    192,
+    161
+   ],
+   "anchor": [
+    128,
+    161
+   ],
+   "footprint": [
+    2,
+    1
+   ],
+   "footprint_diamond_px": [
+    192,
+    96
+   ],
+   "footprint_left_x": 0,
+   "tile_w_suggested": 128
+  },
+  "counter2": {
+   "file": "out/f_counter2.png",
+   "hires": "out/hires/f_counter2.png",
+   "size": [
+    192,
+    176
+   ],
+   "anchor": [
+    128,
+    176
+   ],
+   "footprint": [
+    2,
+    1
+   ],
+   "footprint_diamond_px": [
+    192,
+    96
+   ],
+   "footprint_left_x": 0,
+   "tile_w_suggested": 128
+  },
+  "rug1": {
+   "file": "out/f_rug1.png",
+   "hires": "out/hires/f_rug1.png",
+   "size": [
+    256,
+    128
+   ],
+   "anchor": [
+    128,
+    128
+   ],
+   "footprint": [
+    2,
+    2
+   ],
+   "footprint_diamond_px": [
+    256,
+    128
+   ],
+   "footprint_left_x": 0,
+   "tile_w_suggested": 128
+  },
+  "rug2": {
+   "file": "out/f_rug2.png",
+   "hires": "out/hires/f_rug2.png",
+   "size": [
+    256,
+    128
+   ],
+   "anchor": [
+    128,
+    128
+   ],
+   "footprint": [
+    2,
+    2
+   ],
+   "footprint_diamond_px": [
+    256,
+    128
+   ],
+   "footprint_left_x": 0,
+   "tile_w_suggested": 128
+  },
+  "shelf1": {
+   "file": "out/f_shelf1.png",
+   "hires": "out/hires/f_shelf1.png",
+   "size": [
+    128,
+    187
+   ],
+   "anchor": [
+    64,
+    187
+   ],
+   "footprint": [
+    1,
+    1
+   ],
+   "footprint_diamond_px": [
+    128,
+    64
+   ],
+   "footprint_left_x": 0,
+   "tile_w_suggested": 128,
+   "mirror": {
+    "file": "out/f_shelf1_m.png",
+    "footprint": [
+     1,
+     1
+    ],
+    "anchor": [
+     64,
+     187
+    ],
+    "wall": "left (i=0)"
+   },
+   "wall": "right (j=0)"
+  },
+  "shelf2": {
+   "file": "out/f_shelf2.png",
+   "hires": "out/hires/f_shelf2.png",
+   "size": [
+    128,
+    166
+   ],
+   "anchor": [
+    64,
+    166
+   ],
+   "footprint": [
+    1,
+    1
+   ],
+   "footprint_diamond_px": [
+    128,
+    64
+   ],
+   "footprint_left_x": 0,
+   "tile_w_suggested": 128,
+   "mirror": {
+    "file": "out/f_shelf2_m.png",
+    "footprint": [
+     1,
+     1
+    ],
+    "anchor": [
+     64,
+     166
+    ],
+    "wall": "left (i=0)"
+   },
+   "wall": "right (j=0)"
+  },
+  "mirror1": {
+   "file": "out/f_mirror1.png",
+   "hires": "out/hires/f_mirror1.png",
+   "size": [
+    128,
+    240
+   ],
+   "anchor": [
+    64,
+    240
+   ],
+   "footprint": [
+    1,
+    1
+   ],
+   "footprint_diamond_px": [
+    128,
+    64
+   ],
+   "footprint_left_x": 0,
+   "tile_w_suggested": 128,
+   "mirror": {
+    "file": "out/f_mirror1_m.png",
+    "footprint": [
+     1,
+     1
+    ],
+    "anchor": [
+     64,
+     240
+    ],
+    "wall": "left (i=0)"
+   },
+   "wall": "right (j=0)"
+  },
+  "mirror2": {
+   "file": "out/f_mirror2.png",
+   "hires": "out/hires/f_mirror2.png",
+   "size": [
+    128,
+    240
+   ],
+   "anchor": [
+    64,
+    240
+   ],
+   "footprint": [
+    1,
+    1
+   ],
+   "footprint_diamond_px": [
+    128,
+    64
+   ],
+   "footprint_left_x": 0,
+   "tile_w_suggested": 128,
+   "mirror": {
+    "file": "out/f_mirror2_m.png",
+    "footprint": [
+     1,
+     1
+    ],
+    "anchor": [
+     64,
+     240
+    ],
+    "wall": "left (i=0)"
+   },
+   "wall": "right (j=0)"
+  },
+  "flowers1": {
+   "file": "out/f_flowers1.png",
+   "hires": "out/hires/f_flowers1.png",
+   "size": [
+    128,
+    132
+   ],
+   "anchor": [
+    64,
+    132
+   ],
+   "footprint": [
+    1,
+    1
+   ],
+   "footprint_diamond_px": [
+    128,
+    64
+   ],
+   "footprint_left_x": 0,
+   "tile_w_suggested": 128
+  },
+  "flowers2": {
+   "file": "out/f_flowers2.png",
+   "hires": "out/hires/f_flowers2.png",
+   "size": [
+    128,
+    132
+   ],
+   "anchor": [
+    64,
+    132
+   ],
+   "footprint": [
+    1,
+    1
+   ],
+   "footprint_diamond_px": [
+    128,
+    64
+   ],
+   "footprint_left_x": 0,
+   "tile_w_suggested": 128
+  },
+  "window1": {
+   "file": "out/f_window1.png",
+   "hires": "out/hires/f_window1.png",
+   "size": [
+    192,
+    276
+   ],
+   "anchor": [
+    128,
+    276
+   ],
+   "footprint": [
+    2,
+    1
+   ],
+   "footprint_diamond_px": [
+    192,
+    96
+   ],
+   "footprint_left_x": 0,
+   "tile_w_suggested": 128,
+   "mirror": {
+    "file": "out/f_window1_m.png",
+    "footprint": [
+     1,
+     2
+    ],
+    "anchor": [
+     64,
+     276
+    ],
+    "wall": "left (i=0)"
+   },
+   "wall": "right (j=0)"
+  },
+  "window2": {
+   "file": "out/f_window2.png",
+   "hires": "out/hires/f_window2.png",
+   "size": [
+    192,
+    251
+   ],
+   "anchor": [
+    128,
+    251
+   ],
+   "footprint": [
+    2,
+    1
+   ],
+   "footprint_diamond_px": [
+    192,
+    96
+   ],
+   "footprint_left_x": 0,
+   "tile_w_suggested": 128,
+   "mirror": {
+    "file": "out/f_window2_m.png",
+    "footprint": [
+     1,
+     2
+    ],
+    "anchor": [
+     64,
+     251
+    ],
+    "wall": "left (i=0)"
+   },
+   "wall": "right (j=0)"
+  },
+  "chandelier1": {
+   "file": "out/f_chandelier1.png",
+   "hires": "out/hires/f_chandelier1.png",
+   "size": [
+    176,
+    182
+   ],
+   "anchor": [
+    88,
+    0
+   ],
+   "footprint": null,
+   "anchor_desc": "top-center = ceiling hook",
+   "suggested_hang": "hook ~320-360px (tile_w=128 scale) above the floor point it hangs over; room ceiling is ~480px above floor, does not occupy tiles",
+   "tile_w_suggested": 128
+  },
+  "chandelier2": {
+   "file": "out/f_chandelier2.png",
+   "hires": "out/hires/f_chandelier2.png",
+   "size": [
+    216,
+    216
+   ],
+   "anchor": [
+    108,
+    0
+   ],
+   "footprint": null,
+   "anchor_desc": "top-center = ceiling hook",
+   "suggested_hang": "hook ~320-360px (tile_w=128 scale) above the floor point it hangs over; room ceiling is ~480px above floor, does not occupy tiles",
+   "tile_w_suggested": 128
+  }
+ }
+}
